@@ -116,10 +116,10 @@ img {
   left: 0;
   right: 0;
   height: var(--nav-h);
-  background: rgba(248, 247, 255, .85);
+  background: rgba(26, 20, 60, .92);
   backdrop-filter: blur(16px);
   -webkit-backdrop-filter: blur(16px);
-  border-bottom: 1px solid var(--border);
+  border-bottom: 1px solid rgba(108, 99, 255, .3);
   z-index: 1000;
   transition: box-shadow .3s;
 }
@@ -135,13 +135,14 @@ img {
   justify-content: space-between;
 }
 
-.logo {
+
+.logo {font-family: 'Black Han Sans', sans-serif;
   display: flex;
   align-items: center;
   gap: 8px;
   font-size: 1.35rem;
   font-weight: 800;
-  letter-spacing: -.5px;
+  letter-spacing: 8px;
 }
 
 .logo-icon {
@@ -152,6 +153,10 @@ img {
 
 .logo-accent {
   color: var(--purple);
+}
+
+.logo-white {
+  color: #ffffff;
 }
 
 .nav-links {
@@ -277,8 +282,8 @@ img {
   grid-template-columns: 1fr 1fr;
   align-items: center;
   gap: 48px;
-  padding-top: 48px;
-  padding-bottom: 80px;
+  padding-top: 24px;
+  padding-bottom: 24px;
 }
 
 /* Hero left */
@@ -351,7 +356,7 @@ img {
   width: 310px;
   height: 370px;
   background: #6c63ff;
-  top: 10px;
+  top: 30px;
   left: 50%;
   transform: translateX(-50%);
   border-radius: 50% 50% 46% 46% / 60% 60% 40% 40%;
@@ -362,10 +367,10 @@ img {
   width: 200px;
   height: 200px;
   background: var(--yellow);
-  bottom: 60px;
-  right: 80px;
+  bottom: 10%;
+  left: 50%;
+  transform: translateX(-50%);
   border-radius: 40px;
-  transform: rotate(0deg);
   z-index: 1;
   opacity: .88;
   overflow: hidden;        /* 이미지가 사각형 밖으로 넘치지 않게 */
@@ -666,9 +671,9 @@ img {
 
   .hero-inner {
     grid-template-columns: 1fr;
-    gap: 48px;
-    padding-top: 40px;
-    padding-bottom: 40px;
+    gap: 8px;
+    padding-top: 20px;
+    padding-bottom: 20px;
     text-align: center;
   }
 
@@ -681,7 +686,11 @@ img {
 
   .hero-visual {
     order: 1;
-    height: 420px;
+    height: 320px;
+  }
+
+  .geo-purple {
+    top: 40px;
   }
 
   .hero-subtitle {
@@ -730,6 +739,15 @@ img {
     --nav-h: 60px;
   }
 
+  .hero {
+    min-height: 60svh;
+  }
+
+  .slide-dots {
+    padding-top: 24px;
+    padding-bottom: 24px;
+  }
+
   .container {
     padding: 0 20px;
   }
@@ -747,11 +765,16 @@ img {
     height: 250px;
   }
 
+  .geo-bg {
+    height: 320px;
+  }
+
   .geo-yellow {
     width: 140px;
     height: 140px;
-    bottom: 10px;
-    right: -5px;
+    bottom: 10%;
+    left: 50%;
+    transform: translateX(-50%);
   }
 
   .hero-img-wrap {
